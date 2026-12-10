@@ -64,7 +64,7 @@ An authorized user responsible for managing study spaces and monitoring their us
 - UC-13 – Mark No-Show (Proposed Extension)
 
 ## 6. System Architecture
-  +--------------------------+
++--------------------------+
 |      Browser Client      |
 |    Thymeleaf MVC UI      |
 +------------+-------------+
@@ -98,4 +98,5 @@ An authorized user responsible for managing study spaces and monitoring their us
 |  - Authentication       |
 |  - Timeout / Error       |
 |    Handling               |
++--------------------------+
 +--------------------------+
