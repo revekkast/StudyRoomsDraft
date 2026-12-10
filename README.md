@@ -91,7 +91,6 @@ The following diagram illustrates the main components of the StudyRooms applicat
 |       PostgreSQL         |
 |        Database          |
 +--------------------------+
-
              |
              | HTTP / REST
              v
