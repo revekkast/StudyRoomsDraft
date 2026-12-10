@@ -62,3 +62,40 @@ An authorized user responsible for managing study spaces and monitoring their us
 - UC-11 – Cancel Reservation in Special Cases
 - UC-12 – View Occupancy Statistics
 - UC-13 – Mark No-Show (Proposed Extension)
+
+## 6. System Architecture
+  +--------------------------+
+|      Browser Client      |
+|    Thymeleaf MVC UI      |
++------------+-------------+
+             |
+             | HTTP
+             v
++--------------------------+
+|  StudyRooms Application  |
+|      Spring Boot         |
+|                          |
+|  - MVC Controllers       |
+|  - REST Controllers      |
+|  - Services              |
+|  - Repositories          |
+|  - Spring Security       |
++------------+-------------+
+             |
+             | JDBC
+             v
++--------------------------+
+|       PostgreSQL         |
+|      Database            |
++--------------------------+
+
+             |
+             | HTTP / REST
+             v
++--------------------------+
+|    External Service      |
+|  - GET / POST requests   |
+|  - Authentication       |
+|  - Timeout / Error       |
+|    Handling               |
++--------------------------+
