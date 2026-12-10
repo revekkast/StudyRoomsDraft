@@ -64,6 +64,9 @@ An authorized user responsible for managing study spaces and monitoring their us
 - UC-13 – Mark No-Show (Proposed Extension)
 
 ## 6. System Architecture
+The following diagram illustrates the main components of the StudyRooms application and their communication.
+
+```text
 +--------------------------+
 |      Browser Client      |
 |    Thymeleaf MVC UI      |
@@ -86,7 +89,7 @@ An authorized user responsible for managing study spaces and monitoring their us
              v
 +--------------------------+
 |       PostgreSQL         |
-|      Database            |
+|        Database          |
 +--------------------------+
 
              |
@@ -95,8 +98,8 @@ An authorized user responsible for managing study spaces and monitoring their us
 +--------------------------+
 |    External Service      |
 |  - GET / POST requests   |
-|  - Authentication       |
+|  - Authentication        |
 |  - Timeout / Error       |
-|    Handling               |
+|    Handling              |
 +--------------------------+
-+--------------------------+
+```
